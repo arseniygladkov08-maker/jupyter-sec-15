@@ -1,0 +1,5 @@
+{"request_id": "S1", "path": "/nbconvert/html/demo.ipynb", "status": 200, "csp_header": "sandbox", "label_vuln": false}
+{"request_id": "S2", "path": "/api/contents", "status": 200, "csp_header": "default-src 'self'", "label_vuln": false}
+{"request_id": "C1", "path": "/nbconvert/script/demo.ipynb", "status": 200, "csp_header": "default-src 'self'", "label_vuln": false}
+{"request_id": "T1", "path": "/nbconvert/html/payload.ipynb", "status": 200, "csp_header": "default-src 'self'", "label_vuln": true}
+{"request_id": "T2", "path": "/nbconvert/html/report.ipynb", "status": 200, "csp_header": "", "label_vuln": true}

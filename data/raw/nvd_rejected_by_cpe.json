@@ -1,0 +1,702 @@
+[
+  {
+    "cve_id": "CVE-2020-15110",
+    "published": "2020-07-17T21:15:12.857",
+    "cpes": [
+      "cpe:2.3:a:jupyterhub:kubespawner:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2020-16977",
+    "published": "2020-10-16T23:15:17.103",
+    "cpes": [
+      "cpe:2.3:a:microsoft:visual_studio_code:-:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2020-26250",
+    "published": "2020-12-01T21:15:14.317",
+    "cpes": [
+      "cpe:2.3:a:jupyter:oauthenticator:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2020-26261",
+    "published": "2020-12-09T17:15:30.603",
+    "cpes": [
+      "cpe:2.3:a:jupyterhub:systemdspawner:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2020-36191",
+    "published": "2021-01-13T04:15:13.073",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterhub:1.1.0:-:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2021-27225",
+    "published": "2021-03-01T01:15:12.467",
+    "cpes": [
+      "cpe:2.3:a:dataiku:data_science_studio:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2021-29867",
+    "published": "2021-12-03T17:15:11.507",
+    "cpes": [
+      "cpe:2.3:a:ibm:cognos_analytics:*:*:*:*:*:*:*:*",
+      "cpe:2.3:a:ibm:cognos_analytics:11.1.7:-:*:*:*:*:*:*",
+      "cpe:2.3:a:ibm:cognos_analytics:11.1.7:fixpack1:*:*:*:*:*:*",
+      "cpe:2.3:a:ibm:cognos_analytics:11.1.7:fixpack2:*:*:*:*:*:*",
+      "cpe:2.3:a:ibm:cognos_analytics:11.1.7:fixpack3:*:*:*:*:*:*",
+      "cpe:2.3:a:ibm:cognos_analytics:11.2.0:*:*:*:*:*:*:*",
+      "cpe:2.3:a:netapp:oncommand_insight:-:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2021-39159",
+    "published": "2021-08-25T19:15:14.177",
+    "cpes": [
+      "cpe:2.3:a:jupyter:binderhub:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2021-39160",
+    "published": "2021-08-25T18:15:08.487",
+    "cpes": [
+      "cpe:2.3:a:jupyterhub:nbgitpuller:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2021-41134",
+    "published": "2021-11-03T18:15:08.350",
+    "cpes": [
+      "cpe:2.3:a:jupyter:nbdime:*:*:*:*:*:python:*:*",
+      "cpe:2.3:a:jupyter:nbdime:*:*:*:*:*:python:*:*",
+      "cpe:2.3:a:jupyter:nbdime:*:*:*:*:*:python:*:*",
+      "cpe:2.3:a:jupyter:nbdime:*:*:*:*:*:node.js:*:*",
+      "cpe:2.3:a:jupyter:nbdime:*:*:*:*:*:node.js:*:*",
+      "cpe:2.3:a:jupyter:nbdime-jupyterlab:*:*:*:*:*:node.js:*:*",
+      "cpe:2.3:a:jupyter:nbdime-jupyterlab:*:*:*:*:*:node.js:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2021-41194",
+    "published": "2021-10-28T20:15:07.680",
+    "cpes": [
+      "cpe:2.3:a:jupyterhub:first_use_authenticator:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2021-41247",
+    "published": "2021-11-04T18:15:08.707",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterhub:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2022-0427",
+    "published": "2022-03-28T19:15:08.463",
+    "cpes": [
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:community:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:enterprise:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:community:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:enterprise:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:community:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:enterprise:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2022-21697",
+    "published": "2022-01-25T14:15:08.907",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyter_server_proxy:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2022-2428",
+    "published": "2022-10-17T16:15:20.990",
+    "cpes": [
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:community:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:enterprise:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:community:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:enterprise:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:community:*:*:*",
+      "cpe:2.3:a:gitlab:gitlab:*:*:*:*:enterprise:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2022-31027",
+    "published": "2022-06-09T13:15:08.527",
+    "cpes": [
+      "cpe:2.3:a:jupyter:oauthenticator:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2022-39286",
+    "published": "2022-10-26T20:15:10.490",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyter_core:*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:debian:debian_linux:10.0:*:*:*:*:*:*:*",
+      "cpe:2.3:o:debian:debian_linux:11.0:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fedoraproject:fedora:36:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fedoraproject:fedora:37:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2023-0923",
+    "published": "2023-09-15T21:15:09.153",
+    "cpes": [
+      "cpe:2.3:a:redhat:openshift_data_science:*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:redhat:enterprise_linux:8.0:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2023-25574",
+    "published": "2025-02-25T15:15:16.227",
+    "cpes": [
+      "cpe:2.3:a:jupyter:lti_jupyterhub_authenticator:1.3.0:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2023-35394",
+    "published": "2023-08-08T18:15:13.840",
+    "cpes": [
+      "cpe:2.3:a:microsoft:azure_hdinsight:-:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2023-36018",
+    "published": "2023-11-14T18:15:31.413",
+    "cpes": [
+      "cpe:2.3:a:microsoft:jupyter:*:*:*:*:*:visual_studio_code:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2023-48311",
+    "published": "2023-12-08T20:15:07.573",
+    "cpes": [
+      "cpe:2.3:a:jupyter:dockerspawner:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2023-51277",
+    "published": "2024-01-05T05:15:08.793",
+    "cpes": [
+      "cpe:2.3:a:tinowagner:jupyter_notebook_viewer:*:*:*:*:*:macos:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-22415",
+    "published": "2024-01-18T21:15:09.087",
+    "cpes": [
+      "cpe:2.3:a:jupyter:language_server_protocol_integration:*:*:*:*:*:jupyter:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-27132",
+    "published": "2024-02-23T22:15:55.077",
+    "cpes": [
+      "cpe:2.3:a:lfprojects:mlflow:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-27133",
+    "published": "2024-02-23T22:15:55.287",
+    "cpes": [
+      "cpe:2.3:a:lfprojects:mlflow:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-28179",
+    "published": "2024-03-20T20:15:08.680",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyter_server_proxy:*:*:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:jupyter_server_proxy:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-28188",
+    "published": "2024-05-23T12:15:10.167",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-28233",
+    "published": "2024-03-27T19:15:48.430",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterhub:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-29033",
+    "published": "2024-03-20T21:15:31.593",
+    "cpes": [
+      "cpe:2.3:a:jupyter:oauthenticator:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-35225",
+    "published": "2024-06-11T22:15:09.520",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyter_server_proxy:*:*:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:jupyter_server_proxy:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-37300",
+    "published": "2024-06-12T16:15:12.097",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-39903",
+    "published": "2024-07-12T15:15:11.177",
+    "cpes": [
+      "cpe:2.3:a:widgetti:solara:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2024-41942",
+    "published": "2024-08-08T15:15:17.527",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterhub:*:*:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:jupyterhub:5.0.0:-:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:jupyterhub:5.0.0:beta1:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:jupyterhub:5.0.0:beta2:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-10725",
+    "published": "2025-09-30T18:15:47.900",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-23205",
+    "published": "2025-01-17T21:15:11.850",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-30167",
+    "published": "2025-06-03T17:15:21.520",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyter_core:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-30370",
+    "published": "2025-04-03T22:15:21.190",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-32428",
+    "published": "2025-04-15T00:15:14.880",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-52882",
+    "published": "2025-06-24T20:15:26.543",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-53000",
+    "published": "2025-12-17T21:16:14.473",
+    "cpes": [
+      "cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:python:*:*",
+      "cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-54991",
+    "published": "2026-11-06T21:17:04.210",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2025-55002",
+    "published": "2026-11-06T21:17:04.390",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-102530",
+    "published": "2026-11-06T21:17:05.510",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-102830",
+    "published": "2026-09-29T19:17:25.527",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-102831",
+    "published": "2026-09-29T19:17:25.700",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-102832",
+    "published": "2026-10-13T16:17:09.970",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-102904",
+    "published": "2026-09-29T21:17:18.423",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-108752",
+    "published": "2026-10-11T13:17:20.097",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-111057",
+    "published": "2026-10-19T16:17:03.810",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-111058",
+    "published": "2026-10-19T16:17:03.957",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-111059",
+    "published": "2026-10-19T17:17:02.940",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-114135",
+    "published": "2026-10-21T20:17:25.407",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-114140",
+    "published": "2026-10-21T21:17:56.520",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-11816",
+    "published": "2026-06-11T14:16:26.557",
+    "cpes": [
+      "cpe:2.3:a:keras:keras:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-123854",
+    "published": "2026-11-06T17:17:24.577",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-137189",
+    "published": "2026-11-30T19:17:56.423",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-141341",
+    "published": "2026-12-01T16:18:27.650",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-145830",
+    "published": "2026-12-06T19:17:00.827",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-152703",
+    "published": "2026-12-18T17:18:11.860",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-23528",
+    "published": "2026-01-16T17:15:54.640",
+    "cpes": [
+      "cpe:2.3:a:anaconda:dask:*:*:*:*:*:python:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-2472",
+    "published": "2026-02-20T20:25:24.307",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-25847",
+    "published": "2026-02-09T11:16:15.003",
+    "cpes": [
+      "cpe:2.3:a:jetbrains:pycharm:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-33175",
+    "published": "2026-04-03T22:16:26.483",
+    "cpes": [
+      "cpe:2.3:a:jupyter:oauthenticator:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-33709",
+    "published": "2026-04-03T22:16:26.657",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterhub:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-34052",
+    "published": "2026-04-03T23:17:03.777",
+    "cpes": [
+      "cpe:2.3:a:jupyter:lti_jupyterhub_authenticator:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-39377",
+    "published": "2026-04-21T01:16:05.937",
+    "cpes": [
+      "cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:python:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-39378",
+    "published": "2026-04-21T01:16:06.073",
+    "cpes": [
+      "cpe:2.3:a:jupyter:nbconvert:*:*:*:*:*:python:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-40171",
+    "published": "2026-05-06T20:16:31.857",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-40864",
+    "published": "2026-05-22T21:16:43.177",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterhub:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-44180",
+    "published": "2026-07-16T22:17:02.237",
+    "cpes": [
+      "cpe:2.3:a:jupyter:enterprise_gateway:*:*:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:enterprise_gateway:2.0.0:-:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:enterprise_gateway:2.0.0:rc1:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:enterprise_gateway:2.0.0:rc2:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-44181",
+    "published": "2026-07-16T23:16:16.453",
+    "cpes": [
+      "cpe:2.3:a:jupyter:enterprise_gateway:*:*:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:enterprise_gateway:2.0.0:-:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:enterprise_gateway:2.0.0:rc2:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-44182",
+    "published": "2026-07-16T23:16:16.590",
+    "cpes": [
+      "cpe:2.3:a:jupyter:enterprise_gateway:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-45672",
+    "published": "2026-05-15T21:16:38.510",
+    "cpes": [
+      "cpe:2.3:a:openwebui:open_webui:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-49384",
+    "published": "2026-05-29T19:16:28.453",
+    "cpes": [
+      "cpe:2.3:a:jetbrains:pycharm:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-52816",
+    "published": "2026-06-24T21:16:57.753",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-54338",
+    "published": "2026-08-07T21:17:29.017",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-54527",
+    "published": "2026-07-08T21:16:49.273",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterlab-git:*:*:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:jupyterlab-git:0.30.0:-:*:*:*:*:*:*",
+      "cpe:2.3:a:jupyter:jupyterlab-git:0.30.0:beta3:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-54528",
+    "published": "2026-07-08T21:16:49.407",
+    "cpes": [
+      "cpe:2.3:a:jupyter:jupyterlab-git:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-59831",
+    "published": "2026-07-09T23:17:05.483",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-60008",
+    "published": "2026-10-14T15:17:20.787",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-6658",
+    "published": "2026-06-26T10:16:22.810",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-67338",
+    "published": "2026-08-01T13:17:04.843",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-73415",
+    "published": "2026-08-12T20:17:56.660",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-73416",
+    "published": "2026-08-13T22:17:25.963",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-73417",
+    "published": "2026-08-13T22:17:26.133",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-73626",
+    "published": "2026-08-13T12:17:27.897",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-73627",
+    "published": "2026-08-13T12:17:28.043",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-75060",
+    "published": "2026-08-17T16:17:53.227",
+    "cpes": [
+      "cpe:2.3:a:jetbrains:pycharm:*:*:*:*:*:*:*:*"
+    ],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-77318",
+    "published": "2026-11-19T17:18:59.027",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-77359",
+    "published": "2026-11-19T17:18:59.520",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-86044",
+    "published": "2026-11-06T21:17:12.297",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  },
+  {
+    "cve_id": "CVE-2026-86049",
+    "published": "2026-09-17T21:17:50.213",
+    "cpes": [],
+    "reason": "CPE не относится к целевым продуктам Jupyter"
+  }
+]

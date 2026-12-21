@@ -1,0 +1,144 @@
+{
+  "total_rows": 52,
+  "in_nvd": 27,
+  "in_ghsa": 51,
+  "in_osv": 49,
+  "in_bdu": 0,
+  "in_kev": 0,
+  "in_3_groups": 0,
+  "in_2_groups": 27,
+  "in_1_group": 25,
+  "combos": {
+    "NVD+GHSA+OSV": 26,
+    "GHSA+OSV": 22,
+    "GHSA": 3,
+    "NVD+OSV": 1
+  },
+  "bdu_delay_count": 0,
+  "bdu_delay_median_days": null,
+  "top5_cwe": [
+    [
+      "CWE-79",
+      7
+    ],
+    [
+      "CWE-601",
+      5
+    ],
+    [
+      "CWE-200",
+      3
+    ],
+    [
+      "CWE-532",
+      2
+    ],
+    [
+      "CWE-23",
+      2
+    ]
+  ],
+  "cwe_groups": {
+    "Прочее / не указано": 29,
+    "XSS / вывод в браузер": 7,
+    "CSRF / SSRF / редиректы": 5,
+    "Утечка данных": 5,
+    "Обход путей и файлы": 3,
+    "Аутентификация, токены и доступ": 2,
+    "Выполнение кода и инъекции": 1
+  },
+  "cvss_same_version_pairs": 21,
+  "cvss_same_version_diff_ge_1": [
+    {
+      "cve_id": "CVE-2020-26215",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 6.1,
+      "b": 4.4,
+      "diff": 1.7
+    },
+    {
+      "cve_id": "CVE-2020-26232",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 5.4,
+      "b": 4.1,
+      "diff": 1.3
+    },
+    {
+      "cve_id": "CVE-2021-32797",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 9.6,
+      "b": 7.4,
+      "diff": 2.2
+    },
+    {
+      "cve_id": "CVE-2022-29241",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 8.8,
+      "b": 7.1,
+      "diff": 1.7
+    },
+    {
+      "cve_id": "CVE-2023-39968",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 6.1,
+      "b": 4.3,
+      "diff": 1.8
+    },
+    {
+      "cve_id": "CVE-2023-40170",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 6.1,
+      "b": 4.6,
+      "diff": 1.5
+    },
+    {
+      "cve_id": "CVE-2024-22421",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 6.5,
+      "b": 7.6,
+      "diff": 1.1
+    },
+    {
+      "cve_id": "CVE-2024-43805",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 6.1,
+      "b": 7.6,
+      "diff": 1.5
+    },
+    {
+      "cve_id": "CVE-2026-35397",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 8.8,
+      "b": 7.1,
+      "diff": 1.7
+    },
+    {
+      "cve_id": "CVE-2026-44727",
+      "pair": "NVD 3.1 / CNA 3.1",
+      "a": 5.4,
+      "b": 9.0,
+      "diff": 3.6
+    }
+  ],
+  "cvss_mixed_version_pairs": 2,
+  "cvss_mixed_version_diff_ge_1": [
+    {
+      "cve_id": "CVE-2026-5422",
+      "pair": "NVD 3.1 / CNA 3.0",
+      "a": 8.1,
+      "b": 6.8,
+      "diff": 1.3
+    },
+    {
+      "cve_id": "CVE-2026-6657",
+      "pair": "NVD 3.1 / CNA 3.0",
+      "a": 8.8,
+      "b": 6.1,
+      "diff": 2.7
+    }
+  ],
+  "channels": {
+    "GHSA": 51,
+    "NVD": 1
+  }
+}

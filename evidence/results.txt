@@ -1,0 +1,8 @@
+request_id | path | csp_header | expected | alert | result
+S1 | /nbconvert/html/demo.ipynb | sandbox | False | False | TN
+S2 | /api/contents | default-src 'self' | False | False | TN
+C1 | /nbconvert/script/demo.ipynb | default-src 'self' | False | False | TN
+T1 | /nbconvert/html/payload.ipynb | default-src 'self' | True | True | TP
+T2 | /nbconvert/html/report.ipynb | <empty> | True | True | TP
+
+Итог: TP=2, TN=3, FP=0, FN=0
